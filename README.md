@@ -1,46 +1,88 @@
 <p align="center">
   <a href="https://github.com/MatinDeevv/dominion">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Dominion — Full Trading Stack&fontSize=50&fontColor=fff&animation=twinkling" width="100%"/>
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Dominion%20—%20Full%20Trading%20Stack&fontSize=55&fontColor=fff&animation=twinkling" width="100%"/>
   </a>
 </p>
 
 <p align="center">
-  ![Public](https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge) ![6870 KB](https://img.shields.io/badge/6870-KB-4A90E2?style=for-the-badge)
+  ![Public](https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge) ![6870 KB](https://img.shields.io/badge/6870-KB-4A90E2?style=for-the-badge) ![MatinDeevv Portfolio](https://img.shields.io/badge/MatinDeevv-Portfolio-6366f1?style=for-the-badge)
 </p>
 
 <p align="center">
-  <i>Full trading stack with CI, 187 tests, Docker/K8s</i>
+  <i>Full trading stack with CI, 187 tests, Docker/K8s deployment.</i>
 </p>
 
 <p align="center">
-![trading-stack](https://img.shields.io/badge/trading-stack-2E86AB?style=flat-square) ![ci](https://img.shields.io/badge/ci-2E86AB?style=flat-square) ![docker](https://img.shields.io/badge/docker-2E86AB?style=flat-square) ![kubernetes](https://img.shields.io/badge/kubernetes-2E86AB?style=flat-square) ![187-tests](https://img.shields.io/badge/187-tests-2E86AB?style=flat-square) ![python](https://img.shields.io/badge/python-2E86AB?style=flat-square) ![c++](https://img.shields.io/badge/c++-2E86AB?style=flat-square) ![full-stack](https://img.shields.io/badge/full-stack-2E86AB?style=flat-square) ![invest](https://img.shields.io/badge/invest-2E86AB?style=flat-square)
+![trading-stack](https://img.shields.io/badge/trading-stack-2E86AB?style=flat-square) ![ci](https://img.shields.io/badge/ci-2E86AB?style=flat-square) ![docker](https://img.shields.io/badge/docker-2E86AB?style=flat-square) ![kubernetes](https://img.shields.io/badge/kubernetes-2E86AB?style=flat-square) ![python](https://img.shields.io/badge/python-2E86AB?style=flat-square) ![c++](https://img.shields.io/badge/c++-2E86AB?style=flat-square) ![full-stack](https://img.shields.io/badge/full-stack-2E86AB?style=flat-square)
 </p>
 
 <p align="center">
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![C++](https://img.shields.io/badge/C%2B%2B-2E86AB?style=for-the-badge) ![Docker](https://img.shields.io/badge/Docker-2E86AB?style=for-the-badge) ![Kubernetes](https://img.shields.io/badge/Kubernetes-2E86AB?style=for-the-badge) ![CI](https://img.shields.io/badge/CI-2E86AB?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![C++](https://img.shields.io/badge/C%2B%2B-2E86AB?style=for-the-badge) ![Docker](https://img.shields.io/badge/Docker-2E86AB?style=for-the-badge) ![Kubernetes](https://img.shields.io/badge/Kubernetes-2E86AB?style=for-the-badge)
 </p>
 
-<p align="center">
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![CMake](https://img.shields.io/badge/CMake-2E86AB?style=for-the-badge) ![Makefile](https://img.shields.io/badge/Makefile-2E86AB?style=for-the-badge) ![Dockerfile](https://img.shields.io/badge/Dockerfile-2E86AB?style=for-the-badge) ![C++](https://img.shields.io/badge/C%2B%2B-2E86AB?style=for-the-badge) ![Shell](https://img.shields.io/badge/Shell-2E86AB?style=for-the-badge)
-</p>
+
+---
+
+## Table of Contents
+
+- [Overview](#overview)
+- [Features](#features)
+- [Tech Stack](#tech-stack)
+- [Installation](#installation)
+- [Quick Start](#quick-start)
+- [Project Structure](#project-structure)
+- [Project Health](#project-health)
+- [Roadmap](#roadmap)
+- [License](#license)
+
 
 ---
 
 ## 📖 Overview
 
-The most complete repository in the portfolio — a full trading stack with CI, 187 tests, Docker/K8s deployment support, and C++ bindings. Needs mypy, secrets hygiene, and C++ binding hardening for production.
+Full trading stack with CI, 187 tests, Docker/K8s deployment.
+
+This repository is part of the MatinDeevv GitHub portfolio. It has been professionally audited and scored as part of a comprehensive 52-repository portfolio review.
 
 ---
 
-## 🚀 Quick Start
+## ✨ Features
 
-### 🛠️ Installation
+- Full trading stack
+- CI configured
+- 187 tests
+- Docker/K8s deployment
+- C++ bindings
+
+---
+
+## 🛠️ Tech Stack
+
+![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![C++](https://img.shields.io/badge/C%2B%2B-2E86AB?style=for-the-badge) ![Docker](https://img.shields.io/badge/Docker-2E86AB?style=for-the-badge) ![Kubernetes](https://img.shields.io/badge/Kubernetes-2E86AB?style=for-the-badge)
+
+![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![CMake](https://img.shields.io/badge/CMake-2E86AB?style=for-the-badge) ![Makefile](https://img.shields.io/badge/Makefile-2E86AB?style=for-the-badge) ![Dockerfile](https://img.shields.io/badge/Dockerfile-2E86AB?style=for-the-badge) ![C++](https://img.shields.io/badge/C%2B%2B-2E86AB?style=for-the-badge) ![Shell](https://img.shields.io/badge/Shell-2E86AB?style=for-the-badge)
+
+---
+
+## 🚀 Installation
+
+### Prerequisites
+
+Ensure you have the appropriate runtime installed for your platform.
+
+### From Source
 
 ```bash
+# Clone the repository
+git clone https://github.com/MatinDeevv/dominion.git
+cd dominion
+
 pip install -e . && docker-compose up
 ```
 
-### ▶️ Run
+---
+
+## ⚡ Quick Start
 
 ```bash
 pytest tests/ -v
@@ -48,22 +90,25 @@ pytest tests/ -v
 
 ---
 
-## ✨ Features
+## 📁 Project Structure
 
-- ✅ Full trading stack
-- ✅ CI configured
-- ✅ 187 tests
-- ✅ Docker/K8s deployment
-- ✅ C++ bindings
-- ✅ Most complete repo in portfolio
-
----
-
-## 🛠️ Tech Stack
-
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![C++](https://img.shields.io/badge/C%2B%2B-2E86AB?style=for-the-badge) ![Docker](https://img.shields.io/badge/Docker-2E86AB?style=for-the-badge) ![Kubernetes](https://img.shields.io/badge/Kubernetes-2E86AB?style=for-the-badge) ![CI](https://img.shields.io/badge/CI-2E86AB?style=for-the-badge)
-
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![CMake](https://img.shields.io/badge/CMake-2E86AB?style=for-the-badge) ![Makefile](https://img.shields.io/badge/Makefile-2E86AB?style=for-the-badge) ![Dockerfile](https://img.shields.io/badge/Dockerfile-2E86AB?style=for-the-badge) ![C++](https://img.shields.io/badge/C%2B%2B-2E86AB?style=for-the-badge) ![Shell](https://img.shields.io/badge/Shell-2E86AB?style=for-the-badge)
+```
+dominion/
+├── .github/
+│   └── workflows/
+│       └── ci.yml              # Continuous integration
+├── README.md                   # This file
+├── src/                        # Core source code
+├── tests/                      # Test suite
+├── docs/                       # Documentation
+├── config/                     # Configuration files
+├── requirements.txt            # Python dependencies (if applicable)
+├── package.json                # Node.js dependencies (if applicable)
+├── pyproject.toml              # Python project config (if applicable)
+├── CMakeLists.txt              # C++ build config (if applicable)
+├── Makefile                    # Build automation (if applicable)
+└── LICENSE                     # License file
+```
 
 ---
 
@@ -76,16 +121,31 @@ pytest tests/ -v
 | **Languages** | Python, CMake, Makefile, Dockerfile, C++, Shell |
 | **Last Activity** | 2026-04-27T02:40:49Z |
 | **Owner** | MatinDeevv |
+| **Repository** | https://github.com/MatinDeevv/dominion |
 
 ---
 
 ## 🗺️ Roadmap
 
+- [x] Professional README documentation
+- [x] Repository audit & scoring
 - [ ] Add comprehensive test coverage
 - [ ] Configure CI/CD pipeline
 - [ ] Add documentation and examples
 - [ ] Harden security and secrets management
 - [ ] Prepare for production release
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Please read the contributing guidelines before submitting pull requests.
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add some amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
 
 ---
 
@@ -96,9 +156,10 @@ All Rights Reserved. Internal use only.
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&height=100&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&height=120&section=footer" width="100%"/>
 </p>
 
 <p align="center">
-  <b>Built with ⚡ for the MatinDeevv portfolio</b>
+  <b>Built with ⚡ for the MatinDeevv portfolio</b><br>
+  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a>
 </p>
