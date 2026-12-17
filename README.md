@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  ![Public](https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge) ![Size](https://img.shields.io/badge/Size-6870KB-4A90E2?style=for-the-badge) ![MatinDeevv](https://img.shields.io/badge/Owner-MatinDeevv-6366f1?style=for-the-badge)
+  <img src="https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge" alt="Visibility"> <img src="https://img.shields.io/badge/6870%20KB-4A90E2?style=for-the-badge" alt="Size"> <img src="https://img.shields.io/badge/MatinDeevv-6366f1?style=for-the-badge" alt="Owner">
 </p>
 
 <p align="center">
@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-![trading-stack](https://img.shields.io/badge/trading-stack-2E86AB?style=flat-square) ![ci](https://img.shields.io/badge/ci-2E86AB?style=flat-square) ![docker](https://img.shields.io/badge/docker-2E86AB?style=flat-square) ![kubernetes](https://img.shields.io/badge/kubernetes-2E86AB?style=flat-square) ![python](https://img.shields.io/badge/python-2E86AB?style=flat-square) ![c++](https://img.shields.io/badge/c++-2E86AB?style=flat-square) ![full-stack](https://img.shields.io/badge/full-stack-2E86AB?style=flat-square)
+<img src="https://img.shields.io/badge/trading-stack-2E86AB?style=flat-square" alt="trading-stack"> <img src="https://img.shields.io/badge/ci-2E86AB?style=flat-square" alt="ci"> <img src="https://img.shields.io/badge/docker-2E86AB?style=flat-square" alt="docker"> <img src="https://img.shields.io/badge/kubernetes-2E86AB?style=flat-square" alt="kubernetes"> <img src="https://img.shields.io/badge/python-2E86AB?style=flat-square" alt="python"> <img src="https://img.shields.io/badge/c++-2E86AB?style=flat-square" alt="c++">
 </p>
 
 <p align="center">
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![C++](https://img.shields.io/badge/C%2B%2B-2E86AB?style=for-the-badge) ![Docker](https://img.shields.io/badge/Docker-2E86AB?style=for-the-badge) ![Kubernetes](https://img.shields.io/badge/Kubernetes-2E86AB?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![CMake](https://img.shields.io/badge/CMake-2E86AB?style=for-the-badge) ![Makefile](https://img.shields.io/badge/Makefile-2E86AB?style=for-the-badge) ![Dockerfile](https://img.shields.io/badge/Dockerfile-2E86AB?style=for-the-badge) ![C++](https://img.shields.io/badge/C%2B%2B-2E86AB?style=for-the-badge) ![Shell](https://img.shields.io/badge/Shell-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python"> <img src="https://img.shields.io/badge/C%2B%2B-2E86AB?style=for-the-badge" alt="C++"> <img src="https://img.shields.io/badge/Docker-2E86AB?style=for-the-badge" alt="Docker"> <img src="https://img.shields.io/badge/Kubernetes-2E86AB?style=for-the-badge" alt="Kubernetes">
+<img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python"> <img src="https://img.shields.io/badge/CMake-2E86AB?style=for-the-badge" alt="CMake"> <img src="https://img.shields.io/badge/Makefile-2E86AB?style=for-the-badge" alt="Makefile"> <img src="https://img.shields.io/badge/Dockerfile-2E86AB?style=for-the-badge" alt="Dockerfile"> <img src="https://img.shields.io/badge/C%2B%2B-2E86AB?style=for-the-badge" alt="C++"> <img src="https://img.shields.io/badge/Shell-2E86AB?style=for-the-badge" alt="Shell">
 </p>
 
 ---
@@ -40,7 +40,7 @@
 
 ## 📖 Overview
 
-The most complete repository in the portfolio — a full trading stack with CI, 187 tests, Docker/K8s deployment support, and C++ bindings.
+The most complete repository in the portfolio — a full trading stack with CI, 187 tests, Docker/K8s deployment support.
 
 > This repository is part of the **MatinDeevv GitHub Portfolio** and has been professionally audited and scored as part of a comprehensive 52-repository portfolio review.
 
@@ -48,28 +48,34 @@ The most complete repository in the portfolio — a full trading stack with CI, 
 
 ## ✨ Features
 
-### ✅ Full trading stack
-Complete end-to-end trading system
 
-### ✅ CI configured
-Automated testing pipeline
+<div class="feature-card">
+  <strong>✅ Full trading stack</strong><br>
+  Complete end-to-end trading system
+</div>
 
-### ✅ 187 tests
-Extensive test coverage
+<div class="feature-card">
+  <strong>✅ CI configured</strong><br>
+  Automated testing pipeline
+</div>
 
-### ✅ Docker/K8s
-Containerized deployment
+<div class="feature-card">
+  <strong>✅ 187 tests</strong><br>
+  Extensive test coverage
+</div>
 
-### ✅ C++ bindings
-High-performance components
+<div class="feature-card">
+  <strong>✅ Docker/K8s</strong><br>
+  Containerized deployment
+</div>
 
 ---
 
 ## 🛠️ Tech Stack
 
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![C++](https://img.shields.io/badge/C%2B%2B-2E86AB?style=for-the-badge) ![Docker](https://img.shields.io/badge/Docker-2E86AB?style=for-the-badge) ![Kubernetes](https://img.shields.io/badge/Kubernetes-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python"> <img src="https://img.shields.io/badge/C%2B%2B-2E86AB?style=for-the-badge" alt="C++"> <img src="https://img.shields.io/badge/Docker-2E86AB?style=for-the-badge" alt="Docker"> <img src="https://img.shields.io/badge/Kubernetes-2E86AB?style=for-the-badge" alt="Kubernetes">
 
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![CMake](https://img.shields.io/badge/CMake-2E86AB?style=for-the-badge) ![Makefile](https://img.shields.io/badge/Makefile-2E86AB?style=for-the-badge) ![Dockerfile](https://img.shields.io/badge/Dockerfile-2E86AB?style=for-the-badge) ![C++](https://img.shields.io/badge/C%2B%2B-2E86AB?style=for-the-badge) ![Shell](https://img.shields.io/badge/Shell-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python"> <img src="https://img.shields.io/badge/CMake-2E86AB?style=for-the-badge" alt="CMake"> <img src="https://img.shields.io/badge/Makefile-2E86AB?style=for-the-badge" alt="Makefile"> <img src="https://img.shields.io/badge/Dockerfile-2E86AB?style=for-the-badge" alt="Dockerfile"> <img src="https://img.shields.io/badge/C%2B%2B-2E86AB?style=for-the-badge" alt="C++"> <img src="https://img.shields.io/badge/Shell-2E86AB?style=for-the-badge" alt="Shell">
 
 ---
 
@@ -170,5 +176,5 @@ All Rights Reserved. Internal use only.
 
 <p align="center">
   <b>Built with ⚡ for the MatinDeevv portfolio</b><br>
-  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a> • <a href="https://github.com/MatinDeevv?tab=repositories&q=&type=private&sort=updated">📊 Portfolio Overview</a>
+  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a>
 </p>
